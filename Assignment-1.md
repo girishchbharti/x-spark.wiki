@@ -38,3 +38,10 @@ Here:
 
 The Input File for completing the assignment can be downloaded from here:­ 
 [Sample Data File](https://dumps.wikimedia.org/other/pagecounts­raw/2015/2015­12/pagecounts­20151201­220000 .gz) 
+
+
+### Solutions:
+
+Here is link for the solutions:
+
+[Assignment 1 Solutions](https://github.com/girishchbharti/x-spark/blob/master/src/main/scala/com/knoldus/spark/sessions/assignments/Assignment1.scala)
