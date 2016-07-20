@@ -2,7 +2,7 @@ Welcome to the x-spark wiki!
 
 ### Purpose:
 
-This project is developed for spark practice.
+This project is developed for spark practice. It is a collection of programs for practice. You can navigate through wiki for the details.
 
 ### Assignments:
 
