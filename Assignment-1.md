@@ -5,7 +5,7 @@ Spark dependencies.
  
 **Format of Data​:** 
 
-* First Column: Project Name
+* First Column: Project Code
 * Second Column: Title of Page
 * Third Column: Number of Requests
 * Fourth Column: Size of the content returned
@@ -15,7 +15,7 @@ Spark dependencies.
 `aa 2,4­Dinitrophenylhydrazine/en/Brady%27s_test 1 4680`
 
 Here:
-* Project Name: ­ aa
+* Project Code: ­ aa
 * Page Title: ­ 2,4­Dinitrophenylhydrazine/en/Brady%27s_test
 * Number of Requests: ­ 1
 * Size of the Content: ­ 4680
