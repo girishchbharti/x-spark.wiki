@@ -36,4 +36,4 @@ The Input File for completing the assignment can be downloaded from here:­
 
 Here is link for the solutions:
 
-[Assignment 1 Solutions](https://github.com/girishchbharti/x-spark/blob/master/src/main/scala/com/knoldus/spark/sessions/assignments/Assignment1.scala)
+[Assignment 2 Solutions](https://github.com/girishchbharti/x-spark/blob/master/src/main/scala/com/knoldus/spark/sessions/assignments/Assignment1.scala)
