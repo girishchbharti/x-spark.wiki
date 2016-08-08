@@ -14,7 +14,7 @@ with a block number, intersection or call box, not a specific address.
 
 ### Questions: 
 
-**Q1​. How many different types of calls were made to the Fire Department ? **
+**Q1​. How many different types of calls were made to the Fire Department ?**
  
 **Q2​. How many incidents of each call type were there ?**
  
